@@ -76,7 +76,7 @@ Build and push multiple tags:
 docker buildx bake \
   --file docker-bake.hcl \
   --set php-minicrawler.tags.COMMIT="gitlab.int.wikidi.net:5050/testomato/php-minicrawler:$(git rev-parse --short HEAD)" \
-  --set php-minicrawler.tags.COMMIT="gitlab.int.wikidi.net:5050/testomato/php-minicrawler:v5.2.7" \
+  --set php-minicrawler.tags.COMMIT="gitlab.int.wikidi.net:5050/testomato/php-minicrawler:v5.3.2" \
   --set php-minicrawler.tags.COMMIT="gitlab.int.wikidi.net:5050/testomato/php-minicrawler:latest" \
   --push
 ```
